@@ -31,6 +31,11 @@ Delete tasks using array filtering.
 
 ### ✔ Single File Project
 All logic and UI are written inside **App.jsx** for easy React practice.
+---
+
+## 🌐 LIVE link
+
+**LINK:** https://24-todo.vercel.app/
 
 ---
 
